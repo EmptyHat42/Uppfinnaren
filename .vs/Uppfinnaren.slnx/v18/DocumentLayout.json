@@ -1,0 +1,256 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Tomas\\Desktop\\School\\Uppfinnaren\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D6C880D5-FE35-6288-5782-84A920F05790}|Uppfinnaren\\Uppfinnaren.csproj|c:\\users\\tomas\\desktop\\school\\uppfinnaren\\uppfinnaren\\views\\work\\work.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D6C880D5-FE35-6288-5782-84A920F05790}|Uppfinnaren\\Uppfinnaren.csproj|solutionrelative:uppfinnaren\\views\\work\\work.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6C880D5-FE35-6288-5782-84A920F05790}|Uppfinnaren\\Uppfinnaren.csproj|c:\\users\\tomas\\desktop\\school\\uppfinnaren\\uppfinnaren\\views\\work\\work.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{D6C880D5-FE35-6288-5782-84A920F05790}|Uppfinnaren\\Uppfinnaren.csproj|solutionrelative:uppfinnaren\\views\\work\\work.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6C880D5-FE35-6288-5782-84A920F05790}|Uppfinnaren\\Uppfinnaren.csproj|c:\\users\\tomas\\desktop\\school\\uppfinnaren\\uppfinnaren\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D6C880D5-FE35-6288-5782-84A920F05790}|Uppfinnaren\\Uppfinnaren.csproj|solutionrelative:uppfinnaren\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6C880D5-FE35-6288-5782-84A920F05790}|Uppfinnaren\\Uppfinnaren.csproj|c:\\users\\tomas\\desktop\\school\\uppfinnaren\\uppfinnaren\\models\\work.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6C880D5-FE35-6288-5782-84A920F05790}|Uppfinnaren\\Uppfinnaren.csproj|solutionrelative:uppfinnaren\\models\\work.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6C880D5-FE35-6288-5782-84A920F05790}|Uppfinnaren\\Uppfinnaren.csproj|c:\\users\\tomas\\desktop\\school\\uppfinnaren\\uppfinnaren\\controllers\\workcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6C880D5-FE35-6288-5782-84A920F05790}|Uppfinnaren\\Uppfinnaren.csproj|solutionrelative:uppfinnaren\\controllers\\workcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6C880D5-FE35-6288-5782-84A920F05790}|Uppfinnaren\\Uppfinnaren.csproj|c:\\users\\tomas\\desktop\\school\\uppfinnaren\\uppfinnaren\\models\\iworkrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6C880D5-FE35-6288-5782-84A920F05790}|Uppfinnaren\\Uppfinnaren.csproj|solutionrelative:uppfinnaren\\models\\iworkrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6C880D5-FE35-6288-5782-84A920F05790}|Uppfinnaren\\Uppfinnaren.csproj|c:\\users\\tomas\\desktop\\school\\uppfinnaren\\uppfinnaren\\models\\mockworkrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6C880D5-FE35-6288-5782-84A920F05790}|Uppfinnaren\\Uppfinnaren.csproj|solutionrelative:uppfinnaren\\models\\mockworkrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6C880D5-FE35-6288-5782-84A920F05790}|Uppfinnaren\\Uppfinnaren.csproj|c:\\users\\tomas\\desktop\\school\\uppfinnaren\\uppfinnaren\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6C880D5-FE35-6288-5782-84A920F05790}|Uppfinnaren\\Uppfinnaren.csproj|solutionrelative:uppfinnaren\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6C880D5-FE35-6288-5782-84A920F05790}|Uppfinnaren\\Uppfinnaren.csproj|c:\\users\\tomas\\desktop\\school\\uppfinnaren\\uppfinnaren\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6C880D5-FE35-6288-5782-84A920F05790}|Uppfinnaren\\Uppfinnaren.csproj|solutionrelative:uppfinnaren\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6C880D5-FE35-6288-5782-84A920F05790}|Uppfinnaren\\Uppfinnaren.csproj|c:\\users\\tomas\\desktop\\school\\uppfinnaren\\uppfinnaren\\views\\contact\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D6C880D5-FE35-6288-5782-84A920F05790}|Uppfinnaren\\Uppfinnaren.csproj|solutionrelative:uppfinnaren\\views\\contact\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6C880D5-FE35-6288-5782-84A920F05790}|Uppfinnaren\\Uppfinnaren.csproj|c:\\users\\tomas\\desktop\\school\\uppfinnaren\\uppfinnaren\\controllers\\contactcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6C880D5-FE35-6288-5782-84A920F05790}|Uppfinnaren\\Uppfinnaren.csproj|solutionrelative:uppfinnaren\\controllers\\contactcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6C880D5-FE35-6288-5782-84A920F05790}|Uppfinnaren\\Uppfinnaren.csproj|c:\\users\\tomas\\desktop\\school\\uppfinnaren\\uppfinnaren\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D6C880D5-FE35-6288-5782-84A920F05790}|Uppfinnaren\\Uppfinnaren.csproj|solutionrelative:uppfinnaren\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6C880D5-FE35-6288-5782-84A920F05790}|Uppfinnaren\\Uppfinnaren.csproj|c:\\users\\tomas\\desktop\\school\\uppfinnaren\\uppfinnaren\\uppfinnaren.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D6C880D5-FE35-6288-5782-84A920F05790}|Uppfinnaren\\Uppfinnaren.csproj|solutionrelative:uppfinnaren\\uppfinnaren.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IWorkRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Tomas\\Desktop\\School\\Uppfinnaren\\Uppfinnaren\\Models\\IWorkRepository.cs",
+              "RelativeDocumentMoniker": "Uppfinnaren\\Models\\IWorkRepository.cs",
+              "ToolTip": "C:\\Users\\Tomas\\Desktop\\School\\Uppfinnaren\\Uppfinnaren\\Models\\IWorkRepository.cs",
+              "RelativeToolTip": "Uppfinnaren\\Models\\IWorkRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T08:27:39.884Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Tomas\\Desktop\\School\\Uppfinnaren\\Uppfinnaren\\Program.cs",
+              "RelativeDocumentMoniker": "Uppfinnaren\\Program.cs",
+              "ToolTip": "C:\\Users\\Tomas\\Desktop\\School\\Uppfinnaren\\Uppfinnaren\\Program.cs",
+              "RelativeToolTip": "Uppfinnaren\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T12:44:11.351Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MockWorkRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Tomas\\Desktop\\School\\Uppfinnaren\\Uppfinnaren\\Models\\MockWorkRepository.cs",
+              "RelativeDocumentMoniker": "Uppfinnaren\\Models\\MockWorkRepository.cs",
+              "ToolTip": "C:\\Users\\Tomas\\Desktop\\School\\Uppfinnaren\\Uppfinnaren\\Models\\MockWorkRepository.cs",
+              "RelativeToolTip": "Uppfinnaren\\Models\\MockWorkRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T11:10:01.125Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WorkController.cs",
+              "DocumentMoniker": "C:\\Users\\Tomas\\Desktop\\School\\Uppfinnaren\\Uppfinnaren\\Controllers\\WorkController.cs",
+              "RelativeDocumentMoniker": "Uppfinnaren\\Controllers\\WorkController.cs",
+              "ToolTip": "C:\\Users\\Tomas\\Desktop\\School\\Uppfinnaren\\Uppfinnaren\\Controllers\\WorkController.cs",
+              "RelativeToolTip": "Uppfinnaren\\Controllers\\WorkController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T10:33:46.859Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Contact.cshtml",
+              "DocumentMoniker": "C:\\Users\\Tomas\\Desktop\\School\\Uppfinnaren\\Uppfinnaren\\Views\\Contact\\Contact.cshtml",
+              "RelativeDocumentMoniker": "Uppfinnaren\\Views\\Contact\\Contact.cshtml",
+              "ToolTip": "C:\\Users\\Tomas\\Desktop\\School\\Uppfinnaren\\Uppfinnaren\\Views\\Contact\\Contact.cshtml",
+              "RelativeToolTip": "Uppfinnaren\\Views\\Contact\\Contact.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-10T10:20:27.144Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Tomas\\Desktop\\School\\Uppfinnaren\\Uppfinnaren\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Uppfinnaren\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Tomas\\Desktop\\School\\Uppfinnaren\\Uppfinnaren\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Uppfinnaren\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T10:06:45.784Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Work.cs",
+              "DocumentMoniker": "C:\\Users\\Tomas\\Desktop\\School\\Uppfinnaren\\Uppfinnaren\\Models\\Work.cs",
+              "RelativeDocumentMoniker": "Uppfinnaren\\Models\\Work.cs",
+              "ToolTip": "C:\\Users\\Tomas\\Desktop\\School\\Uppfinnaren\\Uppfinnaren\\Models\\Work.cs",
+              "RelativeToolTip": "Uppfinnaren\\Models\\Work.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T10:42:26.566Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Work.cshtml",
+              "DocumentMoniker": "C:\\Users\\Tomas\\Desktop\\School\\Uppfinnaren\\Uppfinnaren\\Views\\Work\\Work.cshtml",
+              "RelativeDocumentMoniker": "Uppfinnaren\\Views\\Work\\Work.cshtml",
+              "ToolTip": "C:\\Users\\Tomas\\Desktop\\School\\Uppfinnaren\\Uppfinnaren\\Views\\Work\\Work.cshtml",
+              "RelativeToolTip": "Uppfinnaren\\Views\\Work\\Work.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-10T10:34:39.786Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Tomas\\Desktop\\School\\Uppfinnaren\\Uppfinnaren\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Uppfinnaren\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Tomas\\Desktop\\School\\Uppfinnaren\\Uppfinnaren\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Uppfinnaren\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-10T10:21:22.216Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Work.cshtml.css",
+              "DocumentMoniker": "C:\\Users\\Tomas\\Desktop\\School\\Uppfinnaren\\Uppfinnaren\\Views\\Work\\Work.cshtml.css",
+              "RelativeDocumentMoniker": "Uppfinnaren\\Views\\Work\\Work.cshtml.css",
+              "ToolTip": "C:\\Users\\Tomas\\Desktop\\School\\Uppfinnaren\\Uppfinnaren\\Views\\Work\\Work.cshtml.css",
+              "RelativeToolTip": "Uppfinnaren\\Views\\Work\\Work.cshtml.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-12-10T14:10:57.512Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ContactController.cs",
+              "DocumentMoniker": "C:\\Users\\Tomas\\Desktop\\School\\Uppfinnaren\\Uppfinnaren\\Controllers\\ContactController.cs",
+              "RelativeDocumentMoniker": "Uppfinnaren\\Controllers\\ContactController.cs",
+              "ToolTip": "C:\\Users\\Tomas\\Desktop\\School\\Uppfinnaren\\Uppfinnaren\\Controllers\\ContactController.cs",
+              "RelativeToolTip": "Uppfinnaren\\Controllers\\ContactController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T10:17:07.692Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Uppfinnaren",
+              "DocumentMoniker": "C:\\Users\\Tomas\\Desktop\\School\\Uppfinnaren\\Uppfinnaren\\Uppfinnaren.csproj",
+              "RelativeDocumentMoniker": "Uppfinnaren\\Uppfinnaren.csproj",
+              "ToolTip": "C:\\Users\\Tomas\\Desktop\\School\\Uppfinnaren\\Uppfinnaren\\Uppfinnaren.csproj",
+              "RelativeToolTip": "Uppfinnaren\\Uppfinnaren.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-10T13:12:43.046Z",
+              "OwnerCaption": "Uppfinnaren"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Tomas\\Desktop\\School\\Uppfinnaren\\Uppfinnaren\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Uppfinnaren\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Tomas\\Desktop\\School\\Uppfinnaren\\Uppfinnaren\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Uppfinnaren\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-10T13:34:38.387Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

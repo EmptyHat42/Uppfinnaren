@@ -1,0 +1,17 @@
+﻿@model IEnumerable<Work>
+
+@{
+    ViewData["Title"] = "Work";
+}
+
+<h1 class="work-title">Work</h1>
+
+<div class="row flex-nowrap">
+@foreach(var work in Model)
+{
+    <div class="col-4 m-2 border border-3">
+        <h2>@work.WorkName</h2>
+        <img src="~/@work.WorkImage"/>
+    </div>
+}
+</div>

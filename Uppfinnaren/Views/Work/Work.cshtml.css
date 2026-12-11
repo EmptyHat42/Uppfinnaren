@@ -1,0 +1,4 @@
+﻿/* ::Deep to access img inside the razor element properly */
+::deep img {
+    width: 200px;
+}
