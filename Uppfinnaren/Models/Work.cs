@@ -1,9 +1,8 @@
-﻿namespace Uppfinnaren.Models
+﻿namespace Uppfinnaren.Models;
+
+public class Work
 {
-    public class Work
-    {
-        public int WorkId { get; set; }
-        public string WorkName { get; set; } = string.Empty;
-        public string WorkImage { get; set; } = string.Empty;
-    }
+    public int WorkId { get; set; }
+    public string WorkName { get; set; } = string.Empty;
+    public string WorkImage { get; set; } = string.Empty;
 }

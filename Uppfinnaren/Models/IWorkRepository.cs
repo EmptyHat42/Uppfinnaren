@@ -1,8 +1,7 @@
-﻿namespace Uppfinnaren.Models
+﻿namespace Uppfinnaren.Models;
+
+public interface IWorkRepository
 {
-    public interface IWorkRepository
-    {
-        IEnumerable<Work> AllWork { get; }
-        Work? GetWorkById(int workId);
-    }
+    IEnumerable<Work> AllWork { get; }
+    Work? GetWorkById(int workId);
 }
