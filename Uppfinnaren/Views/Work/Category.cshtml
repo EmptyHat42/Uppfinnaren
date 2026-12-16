@@ -1,0 +1,15 @@
+﻿@model CategoryViewModel
+@{
+    ViewData["Title"] = Model.WorkList.WorkListName;
+}
+<h1 class="work-title">@Model.WorkList.WorkListName</h1>
+
+<div class="row flex-nowrap">
+    @foreach (var work in Model.Works)
+    {
+        <div class="col-2 m-2 border border-3">
+            <h2>@work.WorkName</h2>
+            <img src="@Url.Content(work.WorkImage)" />
+        </div>
+    }
+</div>

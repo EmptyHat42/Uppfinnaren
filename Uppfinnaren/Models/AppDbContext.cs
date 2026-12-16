@@ -17,11 +17,11 @@ public class AppDbContext : DbContext
         base.OnModelCreating(modelBuilder);
 
         modelBuilder.Entity<WorkList>().HasData(
-            new WorkList { WorkListId = 1, WorkListName = "Pixel Art" },
-            new WorkList { WorkListId = 2, WorkListName = "Knitting" },
-            new WorkList { WorkListId = 3, WorkListName = "Blacksmithing" },
-            new WorkList { WorkListId = 4, WorkListName = "Leatherworking" },
-            new WorkList { WorkListId = 5, WorkListName = "Breadmaking" }
+            new WorkList { WorkListId = 1, WorkListName = "Pixel Art", WorkListImage = "~/img/pixelart/pixelartlistimg.png" },
+            new WorkList { WorkListId = 2, WorkListName = "Knitting", WorkListImage = "~/img/knitting/knittinglistimg.jpg" },
+            new WorkList { WorkListId = 3, WorkListName = "Blacksmithing", WorkListImage = "~/img/blacksmithing/blacksmithlistimg.jpg" },
+            new WorkList { WorkListId = 4, WorkListName = "Leatherworking", WorkListImage = "~/img/leatherworking/leatherworkinglistimg.jpg" },
+            new WorkList { WorkListId = 5, WorkListName = "Breadmaking", WorkListImage = "~/img/breadmaking/breadmakinglistimg.jpg" }
         );
         modelBuilder.Entity<Work>().HasData(
             new Work { WorkId = 1, WorkListId = 1, WorkName = "Pixel Slime", WorkImage = "~/img/pixelart/Blue_Slime_Idle.gif"},

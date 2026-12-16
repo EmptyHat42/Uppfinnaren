@@ -4,7 +4,7 @@ using Uppfinnaren.Models;
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
-builder.Services.AddScoped<IWorkRepository, MockWorkRepository>();
+builder.Services.AddScoped<IWorkRepository, EFWorkRepository>();
 builder.Services.AddControllersWithViews();
 builder.Services.AddDbContext<AppDbContext>(options =>
     options.UseInMemoryDatabase("CreatedWork")
