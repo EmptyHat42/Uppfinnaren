@@ -1,4 +1,5 @@
-﻿@model IEnumerable<WorkCategory>
+﻿<!-- Don't need to use CategoryViewModel here since only data from WorkCategory is needed -->
+@model IEnumerable<WorkCategory>
 
 @{
     ViewData["Title"] = "Work";
@@ -9,6 +10,7 @@
 <div class="row flex-nowrap">
 @foreach(var workCategory in Model)
 {
+    // asp.net functionality for showing a page based on an Id so only one view is needed for pages with similar layout //
     <a asp-controller="Work" asp-action="Category" asp-route-id="@workCategory.WorkCategoryId">
         <div class="col-2 m-2 border border-3">
             <h2>@workCategory.WorkCategoryName</h2>

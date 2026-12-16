@@ -8,10 +8,11 @@ public class AppDbContext : DbContext
     {
         this.Database.EnsureCreated();
     }
-
+    // One DbSet for categories and one for work //
     public DbSet<WorkCategory> WorkCategories { get; set; } = null!;
     public DbSet<Work> Works { get; set; } = null!;
 
+    // Create the InMemory Database with predefined work and categories //
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
         base.OnModelCreating(modelBuilder);

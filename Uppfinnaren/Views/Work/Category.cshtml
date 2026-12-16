@@ -1,10 +1,12 @@
-﻿@model CategoryViewModel
+﻿<!-- Using CategoryViewModel instead of Work because data is needed from both Work and WorkCategory -->
+@model CategoryViewModel
 @{
     ViewData["Title"] = Model.WorkCategory.WorkCategoryName;
 }
 <h1 class="work-title">@Model.WorkCategory.WorkCategoryName</h1>
 
 <div class="row flex-nowrap">
+    <!-- Gets the data for all work in a specified category thanks to the WorkController and the <a> tag in Work.cshtml -->
     @foreach (var work in Model.Works)
     {
         <div class="col-2 m-2 border border-3">

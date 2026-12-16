@@ -17,19 +17,19 @@ public class WorkController : Controller
         // Get data from list of work categories and show view //
         return View(_workRepository.AllWorkCategories);
     }
-    // Get data from both work and work lists and show view depending on Id //
+    // Get data from both work and work categories and show view depending on Id //
     public IActionResult Category(int id)
     {
         // Get the category //
         var workCategory = _workRepository.GetWorkCategoryById(id);
 
-        // Check if id exists in WorkCategory otherwise go to not found page //
+        // Check if category exists, if not, return 404 //
         if (workCategory == null)
         {
             return NotFound("Nice try but this category does not exist");
         }
 
-
+        // Get all work belonging to the selected category and populate CategoryViewModel //
         var works = _workRepository.AllWork.Where(w => w.WorkCategoryId == id);
         var viewModel = new CategoryViewModel
         {

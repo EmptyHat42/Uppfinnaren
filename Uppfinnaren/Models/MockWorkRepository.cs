@@ -4,6 +4,7 @@ namespace Uppfinnaren.Models;
 
 public class MockWorkRepository : IWorkRepository
 {
+    // Mock repository, was only used in v 1.0 //
     public IEnumerable<WorkCategory> AllWorkCategories =>
         new List<WorkCategory>
         {
