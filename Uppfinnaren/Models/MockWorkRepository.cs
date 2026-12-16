@@ -4,6 +4,13 @@ namespace Uppfinnaren.Models;
 
 public class MockWorkRepository : IWorkRepository
 {
+    public IEnumerable<WorkList> AllWorkLists =>
+        new List<WorkList>
+        {
+            new WorkList {WorkListId = 1, WorkListName = "MockList"}
+        };
+    public WorkList? GetWorkListById(int workListId) => AllWorkLists.FirstOrDefault(w => w.WorkListId == workListId);
+
     public IEnumerable<Work> AllWork =>
         new List<Work>
     {
