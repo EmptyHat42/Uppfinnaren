@@ -9,8 +9,8 @@ public class EFWorkRepository : IWorkRepository
         _appDbContext = appDbContext;
     }
 
-    public IEnumerable<WorkList> AllWorkLists => _appDbContext.WorkLists;
-    public WorkList? GetWorkListById(int workListId) => AllWorkLists.FirstOrDefault(w => w.WorkListId == workListId);
+    public IEnumerable<WorkCategory> AllWorkCategories => _appDbContext.WorkCategories;
+    public WorkCategory? GetWorkCategoryById(int workCategoryId) => AllWorkCategories.FirstOrDefault(w => w.WorkCategoryId == workCategoryId);
     public IEnumerable<Work> AllWork => _appDbContext.Works;
     public Work? GetWorkById(int workId) => AllWork.FirstOrDefault(w => w.WorkId == workId);
 }

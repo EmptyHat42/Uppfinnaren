@@ -1,8 +1,8 @@
 ﻿@model CategoryViewModel
 @{
-    ViewData["Title"] = Model.WorkList.WorkListName;
+    ViewData["Title"] = Model.WorkCategory.WorkCategoryName;
 }
-<h1 class="work-title">@Model.WorkList.WorkListName</h1>
+<h1 class="work-title">@Model.WorkCategory.WorkCategoryName</h1>
 
 <div class="row flex-nowrap">
     @foreach (var work in Model.Works)

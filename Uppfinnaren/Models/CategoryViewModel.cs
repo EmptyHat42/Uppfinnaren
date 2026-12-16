@@ -2,6 +2,6 @@
 
 public class CategoryViewModel
 {
-    public WorkList WorkList { get; set; } = null!;
+    public WorkCategory WorkCategory { get; set; } = null!;
     public IEnumerable<Work> Works { get; set; } = [];
 }

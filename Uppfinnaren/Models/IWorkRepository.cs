@@ -2,8 +2,8 @@
 
 public interface IWorkRepository
 {
-    IEnumerable<WorkList> AllWorkLists { get; }
-    WorkList? GetWorkListById(int workListId);
+    IEnumerable<WorkCategory> AllWorkCategories { get; }
+    WorkCategory? GetWorkCategoryById(int workCategoryId);
     IEnumerable<Work> AllWork { get; }
     Work? GetWorkById(int workId);
 }

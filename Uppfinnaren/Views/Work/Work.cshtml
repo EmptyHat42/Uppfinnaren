@@ -1,4 +1,4 @@
-﻿@model IEnumerable<WorkList>
+﻿@model IEnumerable<WorkCategory>
 
 @{
     ViewData["Title"] = "Work";
@@ -7,12 +7,12 @@
 <h1 class="work-title">Work</h1>
 
 <div class="row flex-nowrap">
-@foreach(var workList in Model)
+@foreach(var workCategory in Model)
 {
-    <a asp-controller="Work" asp-action="Category" asp-route-id="@workList.WorkListId">
+    <a asp-controller="Work" asp-action="Category" asp-route-id="@workCategory.WorkCategoryId">
         <div class="col-2 m-2 border border-3">
-            <h2>@workList.WorkListName</h2>
-            <img src="@Url.Content(workList.WorkListImage)"/>
+            <h2>@workCategory.WorkCategoryName</h2>
+            <img src="@Url.Content(workCategory.WorkCategoryImage)"/>
         </div>
     </a>
 }
