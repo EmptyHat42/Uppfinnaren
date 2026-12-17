@@ -5,16 +5,16 @@
     ViewData["Title"] = "Work";
 }
 
-<h1 class="work-title">Work</h1>
+<h1 class="text-center pb-4 pb-mb-3 pb-xl-2">Work</h1>
 
-<div class="row flex-nowrap">
+<div class="row row-cols-1 row-cols-md-3 row-cols-xl-5">
 @foreach(var workCategory in Model)
 {
     // asp.net functionality for showing a page based on an Id so only one view is needed for pages with similar layout //
-    <a asp-controller="Work" asp-action="Category" asp-route-id="@workCategory.WorkCategoryId">
-        <div class="col-2 m-2 border border-3">
-            <h2>@workCategory.WorkCategoryName</h2>
-            <img src="@Url.Content(workCategory.WorkCategoryImage)"/>
+    <a asp-controller="Work" asp-action="Category" asp-route-id="@workCategory.WorkCategoryId" class="text-decoration-none text-dark hover-resize pb-5 pb-md-4">
+        <div class="border border-2 rounded-4 p-2 pt-0">
+            <h2 class="text-center">@workCategory.WorkCategoryName</h2>
+            <img src="@Url.Content(workCategory.WorkCategoryImage)" alt="@workCategory.WorkCategoryName" class="w-100 rounded-4"/>
         </div>
     </a>
 }

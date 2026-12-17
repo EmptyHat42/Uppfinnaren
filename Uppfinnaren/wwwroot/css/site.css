@@ -36,3 +36,17 @@ body {
 .form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
   text-align: start;
 }
+
+.hover-resize{
+    transition: 0.5s ease;
+}
+
+.hover-resize:hover{
+    transform: scale(110%);
+}
+
+@media (max-width: 576px){
+    .hover-resize:hover{
+        transform: scale(105%);
+    }
+}

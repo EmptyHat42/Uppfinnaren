@@ -25,7 +25,7 @@ public class AppDbContext : DbContext
             new WorkCategory { WorkCategoryId = 5, WorkCategoryName = "Breadmaking", WorkCategoryImage = "~/img/breadmaking/breadmakinglistimg.jpg" }
         );
         modelBuilder.Entity<Work>().HasData(
-            new Work { WorkId = 1, WorkCategoryId = 1, WorkName = "Pixel Slime", WorkImage = "~/img/pixelart/Blue_Slime_Idle.gif"},
+            new Work { WorkId = 1, WorkCategoryId = 1, WorkName = "Pixel Slime", WorkImage = "~/img/pixelart/Blue_Slime_Idle_x10.gif"},
             new Work { WorkId = 2, WorkCategoryId = 1, WorkName = "Pixel Osty", WorkImage = "~/img/pixelart/Osty_STS2_5x.png" },
             new Work { WorkId = 3, WorkCategoryId = 1, WorkName = "Pixel Bee", WorkImage = "~/img/pixelart/Pixel_Bee_Resize.png" },
             new Work { WorkId = 4, WorkCategoryId = 1, WorkName = "Pixel Robot", WorkImage = "~/img/pixelart/Player_front_idle.gif" },
