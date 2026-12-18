@@ -2,7 +2,7 @@
 @model IEnumerable<WorkCategory>
 
 @{
-    ViewData["Title"] = "Work";
+    ViewData["Title"] = "Work"; 
 }
 
 <h1 class="text-center pb-4 pb-mb-3 pb-xl-2">Work</h1>
@@ -11,7 +11,7 @@
 @foreach(var workCategory in Model)
 {
     // asp.net functionality for showing a page based on an Id so only one view is needed for pages with similar layout //
-    <a asp-controller="Work" asp-action="Category" asp-route-id="@workCategory.WorkCategoryId" class="text-decoration-none text-dark hover-resize pb-5 pb-md-4">
+    <a asp-controller="Work" asp-action="Category" asp-route-id="@workCategory.WorkCategoryId" asp-route-slug="@workCategory.Slug" class="text-decoration-none text-dark hover-resize pb-5 pb-md-4">
         <div class="border border-2 rounded-4 p-2 pt-0">
             <h2 class="text-center">@workCategory.WorkCategoryName</h2>
             <img src="@Url.Content(workCategory.WorkCategoryImage)" alt="@workCategory.WorkCategoryName" class="w-100 rounded-4"/>

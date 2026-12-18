@@ -11,13 +11,16 @@ public class WorkController : Controller
     {
         _workRepository = workRepository;
     }
-
+    // Changes the URL to say URL/Work instead of URL/Work/Work //
+    [HttpGet("/Work")]
     public IActionResult Work()
     {
         // Get data from list of work categories and show view //
         return View(_workRepository.AllWorkCategories);
     }
     // Get data from both work and work categories and show view depending on Id //
+    // Takes Slug from WorkCategory.cs adds it to the URL //
+    [HttpGet("/Work/{id:int}/{Slug}")]
     public IActionResult Category(int id)
     {
         // Get the category //
